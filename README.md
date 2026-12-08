@@ -1,3 +1,3 @@
 # First-repository-for-practice
 
-#Hello big, wide world!
+Hello big, wide world!
